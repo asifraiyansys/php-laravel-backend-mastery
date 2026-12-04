@@ -7,5 +7,6 @@
     $name = "Raiyan";
     echo $name;
 
-     echo "\n";
+    echo "\n";
+
 ?>
