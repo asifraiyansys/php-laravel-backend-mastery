@@ -1,0 +1,8 @@
+{
+    "name": "asif/autoload-demo",
+    "autoload": {
+        "classmap": [
+            "src/"
+        ]
+    }
+}

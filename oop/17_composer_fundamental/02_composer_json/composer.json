@@ -1,0 +1,9 @@
+
+{
+    "name": "asif/composer-demo",
+    "description": "Learning Composer",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    }
+}

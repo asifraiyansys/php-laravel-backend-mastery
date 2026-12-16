@@ -1,0 +1,15 @@
+{
+    "name": "asifraiyansys/01_composer_init",
+    "autoload": {
+        "psr-4": {
+            "Asifraiyansys\\01ComposerInit\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "asifraiyansys",
+            "email": "asifraiyansys@gmail.com"
+        }
+    ],
+    "require": {}
+}
