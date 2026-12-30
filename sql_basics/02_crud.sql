@@ -24,3 +24,4 @@ WHERE email = 'sabbirislam@gmail.com';
 
 -- 6. Final Check: Verify the remaining records
 SELECT * FROM users;
+
